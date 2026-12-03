@@ -19,10 +19,10 @@ Infracta Quantitative Systems (infracta.com).
 
 ## Selected work
 
-- **[low-latency-cpp-examples](https://github.com/zlevy-quant/low-latency-cpp-examples)** — runnable low-latency C++: a lock-free SPSC ring buffer, a zero-allocation object pool, a measured tick-to-trade pipeline, a lock-free vs mutex shootout, and a FIX 4.x encoder/parser.
-- **Production trading-systems C++ (real-world, sanitized)** — a broader body of production C++ across the order and execution path: the fail-closed pre-trade risk evaluator, the trade gateway and verdict contract, OMS, event store, fixed-income engine, FIX line, venue gateway, and the async-accept service host with correlation-ID tracing and latency instrumentation. Sanitized and private, available on request.
-- **pretrade-desk** — a compact, dependency-free pre-trade risk engine. A single enforcement boundary runs a chain of fail-closed controls and returns an allow or block verdict with a full audit trail. Type-checked with mypy strict, tested, and run in CI across Python 3.10 to 3.12.
-- **Cross-language strategy parity and validation engine** — a trade-by-trade parity system aligning a PineScript strategy with a Python/Backtrader reimplementation before production cutover. Private, available on request.
+- **[low-latency-cpp-examples](https://github.com/zlevy-quant/low-latency-cpp-examples)** — runnable low-latency C++: a lock-free SPSC ring buffer, a zero-allocation object pool, a measured tick-to-trade pipeline, a lock-free vs mutex shootout, and a FIX 4.x encoder/parser. The production low-latency code is private, available on request under NDA.
+- **Production trading-systems C++ (real-world, sanitized)** — a broader body of production C++ across the order and execution path: the fail-closed pre-trade risk evaluator, the trade gateway and verdict contract, OMS, event store, fixed-income engine, FIX line, venue gateway, and the async-accept service host with correlation-ID tracing and latency instrumentation. Sanitized and private, available on request under NDA.
+- **pretrade-desk** — a compact, dependency-free pre-trade risk engine. A single enforcement boundary runs a chain of fail-closed controls and returns an allow or block verdict with a full audit trail. Type-checked with mypy strict, tested, and run in CI across Python 3.10 to 3.12. The production pre-trade risk engine is private, available on request under NDA.
+- **Cross-language strategy parity and validation engine** — a trade-by-trade parity system aligning a PineScript strategy with a Python/Backtrader reimplementation before production cutover. Private, available on request under NDA. Public methodology write-up: [strategy-parity-methodology](https://github.com/zlevy-quant/strategy-parity-methodology).
 
 ## Elsewhere
 
