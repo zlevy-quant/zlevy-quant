@@ -28,6 +28,6 @@ Infracta Quantitative Systems (infracta.com).
 - Website: https://infracta.com
 - LinkedIn: https://www.linkedin.com/in/zahavalevy
 - Substack: https://therealzahava.substack.com
-- Medium: https://medium.com/@zahavalevy
+- Medium: https://medium.com/@therealzahava
 - Email: z.levy@infracta.com
 - ORCID: 0009-0002-1820-176X
